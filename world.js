@@ -56,3 +56,9 @@ function localDay(){const d=new Date();return {key:[d.getFullYear(),d.getMonth()
 function openLetter(open){const day=localDay();letterMessage.textContent=littleLetters[day.index];letterMessage.hidden=!open;letterButton.setAttribute('aria-expanded',String(open));setPref('gemoy-letter-day',open?day.key:'')}
 openLetter(getPref('gemoy-letter-day')===localDay().key);
 letterButton.addEventListener('click',()=>openLetter(letterButton.getAttribute('aria-expanded')!=='true'));
+
+const littleWorld=document.querySelector('#little-world');
+function revealWorld(hash){if(['#kamar','#companion','#book-heading'].includes(hash)){littleWorld.open=true;return true}return false}
+for(const link of document.querySelectorAll('a[href="#kamar"],a[href="#companion"],a[href="#book-heading"]'))link.addEventListener('click',()=>revealWorld(link.hash));
+if(revealWorld(location.hash))requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());
+window.addEventListener('hashchange',()=>{if(revealWorld(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView()});
