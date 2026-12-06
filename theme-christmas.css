@@ -1,0 +1,18 @@
+
+:root{--paper:#fff5ef;--ink:#482b3c;--muted:#75495c;--rose:#a03f68}
+body{background-color:#f8e3e7;background-image:radial-gradient(ellipse at 15% 0%,#fff7e9,transparent 56%),radial-gradient(ellipse at 100% 25%,#ecc1d0,transparent 56%),linear-gradient(90deg,#cc899b18 1px,transparent 1px),linear-gradient(#cc899b18 1px,transparent 1px);background-size:auto,auto,24px 24px,24px 24px}
+.site{position:relative}.top{border-color:#c994a7}.season-switch{display:inline-flex;align-items:center;min-height:44px;padding:6px 9px;color:#82445c;font-size:11px;font-weight:700;border:1px solid #d6a2ba;border-radius:99px;background:#fff5ed;white-space:nowrap}
+.hero{background:linear-gradient(145deg,#fff4de,#f9d9df 52%,#edb7cc);border-color:#c98ba6;box-shadow:0 5px 0 #cfa1b3,0 12px 24px #a3577918}
+.hero::after{border-color:#bb8298}.letter-kicker{color:#8b3659}.holiday-note{font:italic 13px/1.45 Georgia,serif!important;color:#8d3f5d!important;margin:8px 0!important}.hero h1{color:#783752}.room-jump{background:#fff4df}
+.right{background:#fff6ef;border-color:#d8a5b7}.room-frame{background:#fff8e7;border-color:#c994a9}.room-title h2{color:#793850}.room-heading-icon{background:#f5d0d9}
+.keepsake-book{background:linear-gradient(145deg,#fff4dc,#f6ccd9);border-color:#ce9eb3}.stamp{background:#fff5e2;box-shadow:inset 0 0 0 4px #fff5e2,inset 0 0 0 5px #ddb1bc}
+.keepsake-pin.ribbon{left:12%;top:78%}.keepsake-pin.moon{left:31%;top:25%}
+.holiday-snow{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.holiday-snow i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:#fffdf5;box-shadow:0 0 3px #fff;opacity:.9;animation:drift 9s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes drift{0%,100%{transform:translate(0,0);opacity:.45}50%{transform:translate(9px,24px);opacity:.9}}
+body[data-motion=false] .holiday-snow i{animation:none!important}
+.companion.note{background:radial-gradient(ellipse at 10% 50%,#f7cfdc,transparent 70%),#fff4e6}.companion[data-mood=feed] .companion-cookie{opacity:1}
+@media(max-width:790px){.top-right{gap:6px}.season-switch{font-size:10px;padding:5px 8px}.hero{min-height:285px}.holiday-note{font-size:12px!important}.room-title h2{font-size:28px}}
+@media(max-width:360px){.season-switch{font-size:9px;padding:5px 6px}.wordmark{font-size:25px}.hero{min-height:260px}.holiday-note{font-size:11px!important}.keepsake-pin.moon{left:29%;top:23%}.keepsake-pin.ribbon{left:12%;top:82%}}
+@media(prefers-reduced-motion:reduce){.holiday-snow i{animation:none!important}}
+@media(max-width:340px){.top-right{gap:5px}.wordmark{font-size:23px;gap:3px}.wordmark .bow{width:24px}.share{width:44px;min-width:44px;padding:7px;font-size:18px;display:grid;place-items:center}.share span{display:none}.season-switch{padding:5px 7px;font-size:10px}}
+.companion.note{background:radial-gradient(ellipse at 17% 55%,#f4c5d9,transparent 65%),#fff5ea}

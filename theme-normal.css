@@ -1,0 +1,2 @@
+.season-switch{display:inline-flex;align-items:center;min-height:44px;padding:6px 10px;color:#874764;font-size:12px;font-weight:700;border-bottom:1px solid #d6a2ba;white-space:nowrap}@media(max-width:360px){.season-switch{padding:5px;font-size:11px}}@media(max-width:340px){.top-right{gap:5px}.wordmark{font-size:23px;gap:3px}.wordmark .bow{width:24px}.share{width:44px;min-width:44px;padding:7px;font-size:18px;display:grid;place-items:center}.share span{display:none}.season-switch{padding:5px 7px;font-size:10px}}
+.room-magic{display:none}
